@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/home/Hero";
 import { SearchBar } from "@/components/home/SearchBar";
 import { CategoryList } from "@/components/home/CategoryList";
@@ -10,6 +11,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 font-sans">
+      <Navbar />
       <main className="flex-grow">
         <Hero />
         <div className="-mt-8 pb-12">

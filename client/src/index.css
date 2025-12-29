@@ -24,11 +24,11 @@
   --color-foreground: hsl(222 47% 11%); /* Text Dark: #0F172A */
 
   /* Background Soft: #F8FAFC -> 210 20% 98% */
-  --color-muted: hsl(210 20% 98%);
+  --color-muted: hsl(210 30% 96%);
   --color-muted-foreground: hsl(215 16% 47%); /* Text Muted: #475569 */
 
   /* Cards */
-  --color-card: hsl(0 0% 100%);
+  --color-card: hsl(210 20% 99%);
   --color-card-foreground: hsl(222 47% 11%);
 
   /* Borders */

@@ -3,17 +3,20 @@ import logo from "@assets/Untitled_(3)_1767008376997.png";
 
 export function Hero() {
   return (
-    <section className="relative w-full bg-linear-to-b from-blue-50 to-white pt-12 pb-20 px-4 md:px-8 overflow-hidden">
+    <section className="relative w-full bg-linear-to-b from-blue-50 via-blue-50/40 to-white pt-12 pb-20 px-4 md:px-8 overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col items-center text-center space-y-8 relative z-10">
         
-        {/* Brand Logo */}
+        {/* Brand Logo - Removed duplicate since it's in Navbar now, or kept small for hero impact */}
         <motion.div 
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6 }}
-          className="mb-6"
+          className="mb-2"
         >
-          <img src={logo} alt="Genvica Logo" className="h-16 md:h-24 object-contain" />
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-blue-100 shadow-sm">
+             <div className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
+             <span className="text-xs font-bold text-blue-900 tracking-widest uppercase">Certified Excellence</span>
+          </div>
         </motion.div>
 
         {/* Headline */}
