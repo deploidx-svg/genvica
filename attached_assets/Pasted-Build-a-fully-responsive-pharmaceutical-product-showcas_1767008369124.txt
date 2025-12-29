@@ -1,0 +1,205 @@
+Build a fully responsive pharmaceutical product showcase website.
+
+Color Palette (Strict – Do Not Change)
+
+Use only the following colors across the entire website:
+
+Primary Blue: #1E3A8A
+
+Secondary Blue: #2563EB
+
+Gradient Accent:
+
+#7C3AED → #EC4899 → #F97316
+
+Text Dark: #0F172A
+
+Text Muted: #475569
+
+Background Light: #FFFFFF
+
+Background Soft: #F8FAFC
+
+Border / Divider: #E2E8F0
+
+Do not introduce any new colors.
+
+Project Objective
+
+Create a medicine catalog / pharmaceutical brand showcase website.
+
+This website is:
+
+Informational only
+
+Brand and category based
+
+Not an e-commerce platform
+
+❌ No pricing
+❌ No checkout
+❌ No login
+❌ No medical claims
+
+Design Principles
+
+Clean, professional, pharmaceutical-grade UI
+
+White/light background dominance
+
+Subtle glassmorphism for cards
+
+Smooth, calm animations (fade, slide, expand)
+
+No flashy or playful elements
+
+Trust-focused visual hierarchy
+
+Website Layout & Sections
+1. Hero Section
+
+Brand logo on top
+
+Headline explaining the pharmaceutical brand purpose
+Example tone:
+“Trusted Pharmaceutical Solutions for Everyday Healthcare”
+
+Short description mentioning:
+
+Tablets
+
+Syrups
+
+Capsules
+
+Healthcare formulations
+
+Primary CTA button:
+“Explore Our Medicines”
+
+Soft fade-in animation on load
+
+2. Global Search Bar
+
+Place directly below hero section
+
+Real-time filtering (no page reload)
+
+Search across:
+
+Product name
+
+Dosage form
+
+Brand/category
+
+Clean rounded input
+
+Focus and active states use Primary Blue
+
+3. Medicine Brand / Category Section
+
+Display categories as cards:
+
+Tablets
+
+Syrups
+
+Capsules
+
+Ointments
+
+Supplements
+
+Each card:
+
+White background
+
+Soft shadow
+
+Rounded corners
+
+Hover elevation
+
+Clickable
+
+4. Brand → Product Reveal Interaction
+
+Initially show only category cards
+
+On click:
+
+Smooth accordion expand animation
+
+Reveal products under that category
+
+Only the selected category expands
+
+Each product card:
+
+Product name
+
+Dosage form
+
+Short neutral description
+
+No price
+
+No purchase buttons
+
+5. Product Card Design
+
+Clean white cards
+
+Thin gradient accent line using defined gradient colors
+
+Responsive grid
+
+Smooth hover transition
+
+Mobile-friendly touch spacing
+
+6. Footer
+
+Brand logo
+
+Text: “Pharmaceutical Product Showcase”
+
+Disclaimer:
+“All information is for reference only. Not for direct sale.”
+
+Technical Rules
+
+Fully responsive (mobile / tablet / desktop)
+
+Fast load
+
+Static data only
+
+No backend
+
+No database
+
+SEO-friendly structure
+
+CSS-based smooth animations only
+
+Strict Restrictions
+
+❌ No cart
+❌ No payment
+❌ No pricing
+❌ No login
+❌ No medical advice
+
+End Result
+
+A clean, trustworthy pharmaceutical showcase website that:
+
+Uses the defined color palette strictly
+
+Supports product search
+
+Organizes medicines by category
+
+Feels professional and compliant
